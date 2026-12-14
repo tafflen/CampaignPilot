@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.env
+*.zip
+*.csv
+dataset/
+data/
+output/
+traces/
+cache/
+.pytest_cache/
+.wrangler/

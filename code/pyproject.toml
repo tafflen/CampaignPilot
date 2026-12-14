@@ -1,0 +1,25 @@
+[project]
+name = "orchestrate-campaign-agent"
+version = "0.1.0"
+description = "HackerRank Orchestrate December 2026 - Are the Campaigns Working? Agent and Evaluator"
+requires-python = ">=3.11"
+dependencies = [
+    "pydantic>=2.10.0",
+    "pydantic-ai>=0.1.0",
+    "anthropic>=0.45.0",
+    "google-genai>=1.0.0",
+    "python-dotenv>=1.0.0",
+    "pillow>=10.0.0",
+    "opencv-python-headless>=4.10.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "pytest-asyncio>=0.24.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+asyncio_mode = "auto"
